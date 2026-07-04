@@ -4,6 +4,7 @@ Starter package en français pour un prototype Excel de pilotage des commandes c
 
 ## Contenu
 
+- [templates/customer_order_control_tower.xlsx](templates/customer_order_control_tower.xlsx)
 - [docs/01_architecture_classeur.md](docs/01_architecture_classeur.md)
 - [docs/02_modele_donnees.md](docs/02_modele_donnees.md)
 - [docs/03_kpi_definitions.md](docs/03_kpi_definitions.md)
@@ -33,9 +34,10 @@ Les fichiers CSV de démonstration sont en UTF-8 et séparés par des virgules. 
 ## Ordre recommandé d'utilisation
 
 1. Importer `templates/sample_orders.csv` et `templates/sample_events.csv` dans Excel sous forme de tables.
-2. Charger `templates/data_dictionary.csv` pour documenter les champs.
-3. Appliquer `templates/decision_rules.csv` à la logique de scoring et aux actions recommandées.
-4. Suivre les guides dans `docs/` pour construire le modèle de données, les KPI et le dashboard.
+2. Ouvrir `templates/customer_order_control_tower.xlsx` comme base de travail principale.
+3. Charger `templates/data_dictionary.csv` pour documenter les champs.
+4. Appliquer `templates/decision_rules.csv` à la logique de scoring et aux actions recommandées.
+5. Suivre les guides dans `docs/` pour construire le modèle de données, les KPI et le dashboard.
 
 ## Convention de lecture
 
