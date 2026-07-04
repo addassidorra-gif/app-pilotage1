@@ -1,0 +1,61 @@
+Event_ID,OF,Date_event,Type_evenement,Ancienne_valeur,Nouvelle_valeur,Acteur,Commentaire
+E0001,OF1001,2026-04-01,Création commande,,,Système IFS,Commande reçue dans IFS
+E0002,OF1001,2026-04-02,Validation date promise,2026-04-16,2026-04-12,Julie Martin,Promesse confirmée avec la planification
+E0003,OF1002,2026-04-05,Création commande,,,Système IFS,Commande reçue dans IFS
+E0004,OF1002,2026-04-12,Changement date promise,2026-04-16,2026-04-18,Julie Martin,Nouvelle promesse après arbitrage production
+E0005,OF1003,2026-04-08,Création commande,,,Système IFS,Commande reçue dans IFS
+E0006,OF1003,2026-04-15,Changement ESCAL,P3,P1,Client,Passage à P1 après alerte client
+E0007,OF1004,2026-05-02,Création commande,,,Système IFS,Commande reçue dans IFS
+E0008,OF1004,2026-05-04,Validation date promise,2026-06-30,2026-07-12,Julie Martin,Date promise décalée après négociation client
+E0009,OF1005,2026-05-08,Création commande,,,Système IFS,Commande reçue dans IFS
+E0010,OF1005,2026-05-16,Relance qualité,,,Qualité,Bloquant qualité identifié
+E0011,OF1006,2026-05-10,Création commande,,,Système IFS,Commande reçue dans IFS
+E0012,OF1006,2026-05-24,Confirmation livraison,En cours,Livrée,Julie Martin,Commande livrée à l'heure
+E0013,OF1007,2026-05-15,Création commande,,,Système IFS,Commande reçue dans IFS
+E0014,OF1007,2026-05-28,Changement date promise,2026-06-20,2026-06-25,Julie Martin,Report de la promesse pour sécuriser le flux
+E0015,OF1008,2026-05-20,Création commande,,,Système IFS,Commande reçue dans IFS
+E0016,OF1008,2026-06-03,Confirmation livraison,En cours,Livrée,Julie Martin,Clôture de la commande après retard
+E0017,OF1009,2026-04-10,Création commande,,,Système IFS,Commande reçue dans IFS
+E0018,OF1009,2026-04-22,Confirmation livraison,En cours,Livrée,Karim Benali,Commande livrée à l'heure
+E0019,OF1010,2026-04-12,Création commande,,,Système IFS,Commande reçue dans IFS
+E0020,OF1010,2026-05-01,Fermeture RMA,Ouverte,Fermée,Qualité,RMA traitée et clôturée
+E0021,OF1011,2026-05-01,Création commande,,,Système IFS,Commande reçue dans IFS
+E0022,OF1011,2026-05-07,Validation date promise,2026-06-30,2026-07-08,Karim Benali,Promesse confirmée avec marge client
+E0023,OF1012,2026-05-04,Création commande,,,Système IFS,Commande reçue dans IFS
+E0024,OF1012,2026-05-10,Changement ESCAL,P3,P1,Client,Escalade directe sur point critique
+E0025,OF1013,2026-05-09,Création commande,,,Système IFS,Commande reçue dans IFS
+E0026,OF1013,2026-05-20,Confirmation livraison,En cours,Livrée,Karim Benali,Commande livrée à l'heure
+E0027,OF1014,2026-05-11,Création commande,,,Système IFS,Commande reçue dans IFS
+E0028,OF1014,2026-05-27,Changement date promise,2026-05-29,2026-06-01,Sophie Dubois,Replanification après arbitrage qualité
+E0029,OF1015,2026-05-18,Création commande,,,Système IFS,Commande reçue dans IFS
+E0030,OF1015,2026-05-24,Changement ESCAL,P3,P2,Client,Montée de criticité après relance client
+E0031,OF1016,2026-05-23,Création commande,,,Système IFS,Commande reçue dans IFS
+E0032,OF1016,2026-06-18,Confirmation livraison,En cours,Livrée,Karim Benali,Commande livrée avec retard
+E0033,OF1017,2026-04-15,Création commande,,,Système IFS,Commande reçue dans IFS
+E0034,OF1017,2026-04-28,Confirmation livraison,En cours,Livrée,Sophie Dubois,Commande livrée à l'heure
+E0035,OF1018,2026-04-18,Création commande,,,Système IFS,Commande reçue dans IFS
+E0036,OF1018,2026-05-12,Changement date promise,2026-06-22,2026-06-30,Sophie Dubois,Report de promesse lié à l'approvisionnement
+E0037,OF1019,2026-04-20,Création commande,,,Système IFS,Commande reçue dans IFS
+E0038,OF1019,2026-05-03,Ouverture RMA,Aucune,Ouverte,Qualité,RMA ouverte sur non-conformité détectée
+E0039,OF1020,2026-05-03,Création commande,,,Système IFS,Commande reçue dans IFS
+E0040,OF1020,2026-05-18,Relance production,,,Sophie Dubois,Blocage production traité avec atelier
+E0041,OF1021,2026-05-10,Création commande,,,Système IFS,Commande reçue dans IFS
+E0042,OF1021,2026-05-14,Validation date promise,2026-07-09,2026-07-15,Sophie Dubois,Promesse ajustée à la capacité disponible
+E0043,OF1022,2026-05-14,Création commande,,,Système IFS,Commande reçue dans IFS
+E0044,OF1022,2026-05-28,Confirmation livraison,En cours,Livrée,Sophie Dubois,Commande livrée à l'heure
+E0045,OF1023,2026-06-01,Création commande,,,Système IFS,Commande reçue dans IFS
+E0046,OF1023,2026-06-12,Changement ESCAL,P3,P1,Client,Escalade directe du client
+E0047,OF1024,2026-06-05,Création commande,,,Système IFS,Commande reçue dans IFS
+E0048,OF1024,2026-06-18,Changement date promise,2026-06-16,2026-06-18,Sophie Dubois,Promesse ajustée de deux jours
+E0049,OF1025,2026-04-22,Création commande,,,Système IFS,Commande reçue dans IFS
+E0050,OF1025,2026-05-06,Confirmation livraison,En cours,Livrée,Julie Martin,Commande livrée à l'heure
+E0051,OF1026,2026-04-25,Création commande,,,Système IFS,Commande reçue dans IFS
+E0052,OF1026,2026-05-30,Ouverture RMA,Aucune,Ouverte,Qualité,RMA ouverte en cours de traitement
+E0053,OF1027,2026-05-02,Création commande,,,Système IFS,Commande reçue dans IFS
+E0054,OF1027,2026-05-12,Changement ESCAL,P2,P1,Client,Passage à P1 après alerte client
+E0055,OF1028,2026-05-06,Création commande,,,Système IFS,Commande reçue dans IFS
+E0056,OF1028,2026-05-19,Confirmation livraison,En cours,Livrée,Julie Martin,Commande livrée à l'heure
+E0057,OF1029,2026-05-18,Création commande,,,Système IFS,Commande reçue dans IFS
+E0058,OF1029,2026-05-30,Validation date promise,2026-07-05,2026-07-10,Julie Martin,Nouvelle date promise validée
+E0059,OF1030,2026-05-20,Création commande,,,Système IFS,Commande reçue dans IFS
+E0060,OF1030,2026-06-02,Changement date promise,2026-06-04,2026-06-07,Julie Martin,Promesse décalée après arbitrage approvisionnement

@@ -1,0 +1,28 @@
+Table,Champ,Type,Obligatoire,Calculé,Description,Exemple
+Orders,OF,Texte,Oui,Non,Identifiant unique de la commande,OF1001
+Orders,Client,Texte,Oui,Non,Nom du client,Airbus Helicopters
+Orders,Référence,Texte,Oui,Non,Référence article ou commande,REF-NH90-001
+Orders,Programme,Texte,Oui,Non,Programme industriel,NH90
+Orders,Chargé d'affaires,Texte,Oui,Non,Responsable du portefeuille,Julie Martin
+Orders,Date demandée,Date,Oui,Non,Date souhaitée par le client,2026-04-01
+Orders,Date promise,Date,Oui,Non,Date confirmée au client,2026-04-12
+Orders,Date réelle,Date,Non,Non,Date de livraison réelle si la commande est clôturée,2026-04-12
+Orders,Statut,Texte,Oui,Non,Statut opérationnel de la commande,Clos
+Orders,ESCAL,Texte,Oui,Non,Niveau d'escalade client P1 P2 ou P3,P2
+Orders,RMA,Texte,Oui,Non,État du retour client ou de la non-conformité,Aucune
+Orders,COLLAB_pct,Numérique,Oui,Non,Indice de collaboration exprimé en pourcentage,76
+Orders,Retard_jours,Numérique,Oui,Oui,Jours de retard à la date de référence,3
+Orders,Cause du retard,Texte,Non,Non,Cause racine principale du retard,Production
+Orders,Transport,Texte,Oui,Non,Niveau de transport ou d'urgence logistique,Express
+Orders,Quantité,Numérique,Oui,Non,Volume de la commande,180
+Orders,Score_criticité,Numérique,Oui,Oui,Score de priorisation sur 100,54
+Orders,Priorité,Texte,Oui,Oui,Classe de priorité métier,Haute
+Orders,Action recommandée,Texte,Oui,Oui,Action suggérée par les règles métier,Contacter Production
+Events,Event_ID,Texte,Oui,Non,Identifiant unique de l'événement,E0001
+Events,OF,Texte,Oui,Non,Identifiant de la commande concernée,OF1001
+Events,Date_event,Date,Oui,Non,Date de l'événement,2026-04-01
+Events,Type_evenement,Texte,Oui,Non,Nature de l'événement métier,Création commande
+Events,Ancienne_valeur,Texte,Non,Non,Valeur avant changement,P3
+Events,Nouvelle_valeur,Texte,Non,Non,Valeur après changement,P2
+Events,Acteur,Texte,Oui,Non,Fonction ou personne à l'origine de l'événement,Julie Martin
+Events,Commentaire,Texte,Non,Non,Commentaire court et exploitable,Promesse confirmée avec la planification
