@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import csv
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -109,7 +109,7 @@ def build_workbook() -> None:
     ], start=6):
         ws_readme[f"A{idx}"] = line
     ws_readme["A11"] = "Date de génération"
-    ws_readme["B11"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    ws_readme["B11"] = "Généré via scripts/build_excel_template.py"
     ws_readme.freeze_panes = "A3"
     set_column_widths(ws_readme, minimum=18, maximum=90)
 
