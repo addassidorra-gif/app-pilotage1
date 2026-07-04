@@ -14,6 +14,8 @@ Starter package en français pour un prototype Excel de pilotage des commandes c
 - [templates/decision_rules.csv](templates/decision_rules.csv)
 - [templates/sample_orders.csv](templates/sample_orders.csv)
 - [templates/sample_events.csv](templates/sample_events.csv)
+- [scripts/build_excel_template.py](scripts/build_excel_template.py)
+- [requirements.txt](requirements.txt)
 
 ## Objectif
 
@@ -51,3 +53,9 @@ Les fichiers CSV de démonstration sont en UTF-8 et séparés par des virgules. 
 ## Cible métier
 
 Le package est pensé pour un bureau de chargés d'affaires travaillant sur plusieurs centaines de commandes avec besoin de lecture rapide, d'alertes visuelles et de décisions quotidiennes sur les retards, les escalades et les retours clients.
+
+## Régénération du classeur
+
+Le fichier [templates/customer_order_control_tower.xlsx](templates/customer_order_control_tower.xlsx) peut être régénéré à partir des CSV avec le script [scripts/build_excel_template.py](scripts/build_excel_template.py).
+
+La dépendance minimale est listée dans [requirements.txt](requirements.txt).
