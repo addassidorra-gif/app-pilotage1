@@ -1,0 +1,19 @@
+Regle_ID,Condition,Priorite,Action_recommandee,Responsable,SLA,Commentaire
+R01,ESCAL = P1 et Statut <> Clos,Très haute,Priorité immédiate,Chargé d'affaires,0 h,Bascule en suivi quotidien
+R02,Retard_jours >= 10,Très haute,Contacter Production,Chargé d'affaires,2 h,Obtenir un plan de fin actualisé
+R03,Retard_jours entre 5 et 9,Haute,Relancer Planification,Chargé d'affaires,4 h,Recaler la date promise
+R04,RMA = Ouverte,Haute,Suivi Qualité,Qualité,8 h,Traiter le retour client en priorité
+R05,COLLAB_pct < 60 et Date promise > Date demandée,Haute,Négociation client,Chargé d'affaires,24 h,Réévaluer l'engagement pris au client
+R06,Transport = Flash et Statut = Ouvert,Haute,Vérifier expédition,Logistique,2 h,Sécuriser le flux physique
+R07,ESCAL = P3 et Retard_jours = 0,Basse,Surveillance standard,Chargé d'affaires,48 h,Commande sous contrôle
+R08,Passage direct P3 vers P1 dans FACT_Events,Très haute,Régulariser le canal d'escalade,Chargé d'affaires,0 h,Respect du processus d'escalade
+R09,Date promise dépassée et Date réelle vide,Très haute,Ouvrir action de rattrapage,Production,1 h,Créer un plan de reprise
+R10,Quantité >= 500 et Retard_jours > 0,Haute,Sécuriser capacité,Planification,4 h,Protéger le portefeuille charge
+R11,Programme = Falcon 10X et RMA = Ouverte,Haute,Alignement client-Qualité,Qualité,8 h,Coordination renforcée
+R12,Client stratégique et ESCAL = P2,Haute,Revue hebdomadaire,Chargé d'affaires,24 h,Suivi portefeuille stratégique
+R13,Statut = Clos et Retard_jours = 0,Basse,Clôture administrative,ADV,24 h,Nettoyage du dossier
+R14,Statut = En retard et Cause du retard = Transport,Haute,Transport flash,Logistique,2 h,Accélérer l'acheminement
+R15,COLLAB_pct >= 85 et Retard_jours > 0,Moyenne,Confirmer nouvelle promesse,Chargé d'affaires,12 h,Préserver la relation client
+R16,Cause du retard = Approvisionnement,Haute,Relancer Approvisionnement,Approvisionnement,4 h,Priorité matière première
+R17,Cause du retard = Qualité,Haute,Relancer Qualité,Qualité,4 h,Lever le blocage de conformité
+R18,Client avec plus de 3 commandes P1,Très haute,Revue portefeuille client,Manager,24 h,Réunion de pilotage dédiée

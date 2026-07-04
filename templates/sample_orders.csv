@@ -1,0 +1,41 @@
+OF,Client,Référence,Programme,Chargé d'affaires,Date demandée,Date promise,Date réelle,Statut,ESCAL,RMA,COLLAB_pct,Retard_jours,Cause du retard,Transport,Quantité,Score_criticité,Priorité,Action recommandée
+OF1001,Airbus Helicopters,REF-NH90-001,NH90,Julie Martin,2026-04-01,2026-04-12,2026-04-12,Clos,P3,Aucune,92,0,Aucun,Standard,120,18,Basse,Clôture administrative
+OF1002,Airbus Helicopters,REF-NH90-002,NH90,Julie Martin,2026-04-05,2026-04-18,2026-04-21,Clos,P2,Aucune,76,3,Production,Express,180,54,Haute,Contacter Production
+OF1003,Airbus Helicopters,REF-NH90-003,NH90,Julie Martin,2026-04-08,2026-06-18,,En retard,P1,Ouverte,48,16,Approvisionnement,Flash,260,91,Critique,Priorité immédiate
+OF1004,Airbus Helicopters,REF-NH90-004,NH90,Julie Martin,2026-05-02,2026-07-12,,Ouvert,P3,Aucune,88,0,Aucun,Standard,90,24,Basse,Surveillance standard
+OF1005,Airbus Helicopters,REF-NH90-005,NH90,Julie Martin,2026-05-08,2026-05-22,2026-05-25,Clos,P2,Aucune,67,3,Qualité,Express,140,61,Haute,Relancer Qualité
+OF1006,Airbus Helicopters,REF-NH90-006,NH90,Julie Martin,2026-05-10,2026-05-24,2026-05-24,Clos,P3,Aucune,95,0,Aucun,Standard,110,17,Basse,Clôture administrative
+OF1007,Airbus Helicopters,REF-NH90-007,NH90,Julie Martin,2026-05-15,2026-06-25,,En retard,P2,Aucune,58,9,Transport,Express,210,72,Haute,Vérifier expédition
+OF1008,Airbus Helicopters,REF-NH90-008,NH90,Julie Martin,2026-05-20,2026-05-30,2026-06-03,Clos,P1,Aucune,64,4,Production,Flash,175,83,Critique,Priorité immédiate
+OF1009,Safran Aerosystems,REF-A320-001,A320,Karim Benali,2026-04-10,2026-04-22,2026-04-22,Clos,P3,Aucune,90,0,Aucun,Standard,200,20,Basse,Clôture administrative
+OF1010,Safran Aerosystems,REF-A320-002,A320,Karim Benali,2026-04-12,2026-05-02,2026-05-06,Clos,P2,Fermée,71,4,Client,Express,240,58,Haute,Suivi Qualité
+OF1011,Safran Aerosystems,REF-A320-003,A320,Karim Benali,2026-05-01,2026-07-08,,Ouvert,P3,Aucune,86,0,Aucun,Standard,130,26,Basse,Surveillance standard
+OF1012,Safran Aerosystems,REF-A320-004,A320,Karim Benali,2026-05-04,2026-06-27,,En retard,P1,Ouverte,54,7,Planification,Flash,310,92,Critique,Priorité immédiate
+OF1013,Safran Aerosystems,REF-A320-005,A320,Karim Benali,2026-05-09,2026-05-20,2026-05-20,Clos,P3,Aucune,93,0,Aucun,Standard,160,19,Basse,Clôture administrative
+OF1014,Safran Aerosystems,REF-A320-006,A320,Karim Benali,2026-05-11,2026-06-01,2026-06-04,Clos,P2,Aucune,75,3,Qualité,Express,190,63,Haute,Relancer Qualité
+OF1015,Safran Aerosystems,REF-A320-007,A320,Karim Benali,2026-05-18,2026-06-28,,En retard,P2,Aucune,61,6,Production,Express,220,69,Haute,Contacter Production
+OF1016,Safran Aerosystems,REF-A320-008,A320,Karim Benali,2026-05-23,2026-06-12,2026-06-18,Clos,P1,Aucune,69,6,Transport,Flash,150,86,Critique,Priorité immédiate
+OF1017,Thales Alenia Space,REF-F10-001,Falcon 10X,Sophie Dubois,2026-04-15,2026-04-28,2026-04-28,Clos,P3,Aucune,94,0,Aucun,Standard,80,16,Basse,Clôture administrative
+OF1018,Thales Alenia Space,REF-F10-002,Falcon 10X,Sophie Dubois,2026-04-18,2026-06-30,,En retard,P2,Aucune,57,4,Approvisionnement,Express,260,74,Haute,Relancer Approvisionnement
+OF1019,Thales Alenia Space,REF-F10-003,Falcon 10X,Sophie Dubois,2026-04-20,2026-05-12,,En retard,P1,Ouverte,52,4,Qualité,Flash,140,89,Critique,Priorité immédiate
+OF1020,Thales Alenia Space,REF-F10-004,Falcon 10X,Sophie Dubois,2026-05-03,2026-05-25,2026-05-29,Clos,P2,Aucune,74,4,Production,Express,210,66,Haute,Contacter Production
+OF1021,Thales Alenia Space,REF-F10-005,Falcon 10X,Sophie Dubois,2026-05-10,2026-07-15,,Ouvert,P3,Aucune,87,0,Aucun,Standard,100,23,Basse,Surveillance standard
+OF1022,Thales Alenia Space,REF-F10-006,Falcon 10X,Sophie Dubois,2026-05-14,2026-05-28,2026-05-28,Clos,P3,Aucune,96,0,Aucun,Standard,115,15,Basse,Clôture administrative
+OF1023,Thales Alenia Space,REF-F10-007,Falcon 10X,Sophie Dubois,2026-06-01,2026-06-24,,En retard,P1,Aucune,50,10,Client,Flash,170,88,Critique,Priorité immédiate
+OF1024,Thales Alenia Space,REF-F10-008,Falcon 10X,Sophie Dubois,2026-06-05,2026-06-18,2026-06-22,Clos,P2,Aucune,70,4,Transport,Express,240,60,Haute,Vérifier expédition
+OF1025,Daher,REF-A350-001,A350,Julie Martin,2026-04-22,2026-05-06,2026-05-06,Clos,P3,Aucune,91,0,Aucun,Standard,190,18,Basse,Clôture administrative
+OF1026,Daher,REF-A350-002,A350,Julie Martin,2026-04-25,2026-06-26,,En retard,P2,Ouverte,63,8,Qualité,Express,230,78,Haute,Suivi Qualité
+OF1027,Daher,REF-A350-003,A350,Julie Martin,2026-05-02,2026-05-20,2026-05-26,Clos,P1,Fermée,55,6,Production,Flash,275,87,Critique,Priorité immédiate
+OF1028,Daher,REF-A350-004,A350,Julie Martin,2026-05-06,2026-05-19,2026-05-19,Clos,P3,Aucune,89,0,Aucun,Standard,145,21,Basse,Clôture administrative
+OF1029,Daher,REF-A350-005,A350,Julie Martin,2026-05-18,2026-07-10,,Ouvert,P3,Aucune,84,0,Aucun,Standard,125,27,Basse,Surveillance standard
+OF1030,Daher,REF-A350-006,A350,Julie Martin,2026-05-20,2026-06-07,2026-06-10,Clos,P2,Aucune,73,3,Approvisionnement,Express,260,62,Haute,Relancer Approvisionnement
+OF1031,Daher,REF-A350-007,A350,Julie Martin,2026-05-24,2026-06-25,,En retard,P1,Aucune,49,9,Transport,Flash,160,90,Critique,Priorité immédiate
+OF1032,Daher,REF-A350-008,A350,Julie Martin,2026-06-02,2026-06-20,2026-06-24,Clos,P2,Aucune,68,4,Client,Express,205,59,Haute,Contacter Client
+OF1033,ATR,REF-ATR72-001,ATR72,Karim Benali,2026-04-28,2026-05-10,2026-05-10,Clos,P3,Aucune,92,0,Aucun,Standard,95,17,Basse,Clôture administrative
+OF1034,ATR,REF-ATR72-002,ATR72,Karim Benali,2026-05-01,2026-06-28,,En retard,P2,Aucune,60,6,Planification,Express,180,71,Haute,Contacter Planification
+OF1035,ATR,REF-ATR72-003,ATR72,Karim Benali,2026-05-07,2026-05-23,2026-05-27,Clos,P1,Fermée,53,4,Qualité,Flash,155,84,Critique,Suivi Qualité
+OF1036,ATR,REF-ATR72-004,ATR72,Karim Benali,2026-05-12,2026-05-26,2026-05-26,Clos,P3,Aucune,94,0,Aucun,Standard,175,16,Basse,Clôture administrative
+OF1037,ATR,REF-ATR72-005,ATR72,Karim Benali,2026-05-20,2026-07-14,,Ouvert,P3,Aucune,82,0,Aucun,Standard,130,25,Basse,Surveillance standard
+OF1038,ATR,REF-ATR72-006,ATR72,Karim Benali,2026-05-26,2026-06-14,2026-06-19,Clos,P2,Aucune,72,5,Production,Express,220,64,Haute,Contacter Production
+OF1039,ATR,REF-ATR72-007,ATR72,Karim Benali,2026-06-03,2026-06-22,,En retard,P1,Ouverte,47,12,Transport,Flash,190,93,Critique,Priorité immédiate
+OF1040,ATR,REF-ATR72-008,ATR72,Karim Benali,2026-06-08,2026-06-25,2026-06-30,Clos,P2,Aucune,66,5,Client,Express,240,57,Haute,Relancer Client
